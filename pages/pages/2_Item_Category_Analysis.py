@@ -10,6 +10,7 @@ st.title("🛒 Item Category Analysis")
 
 df = load_data()
 
+
 category_sales = get_item_category_analysis(df)
 
 fig = px.bar(
